@@ -1,6 +1,6 @@
 # Founder Shorts: Motion Style System
 
-![Founder Shorts style system](assets/00-hero.png)
+![Founder Shorts style system](00-hero.png)
 
 A reusable editing system for 30 to 60 second vertical shorts cut from long-form talks: a talking head, plus an animated visual for every sentence. It covers 5 layouts, 24 visuals, 4 caption treatments and one pure black and white palette.
 
@@ -23,7 +23,7 @@ Reverse-engineered from a study of a dozen founder-interview shorts, then rebuil
 
 ## 1. Palette
 
-![Palette and type](assets/02-palette-type.png)
+![Palette and type](02-palette-type.png)
 
 Pure black, no hue. Emphasis comes from **brightness and glow**, not color.
 
@@ -66,7 +66,7 @@ The same tokens are in [`tokens/palette.json`](tokens/palette.json). Change them
 
 ## 3. Layouts
 
-![Layouts](assets/01-layouts.png)
+![Layouts](01-layouts.png)
 
 Choose the layout from the **source footage**, not the topic. Visuals, captions and palette stay the same in all five.
 
@@ -82,7 +82,7 @@ Choose the layout from the **source footage**, not the topic. Visuals, captions 
 
 ## 4. Visual library
 
-![Visual library](assets/04-visual-library.png)
+![Visual library](04-visual-library.png)
 
 One visual per sentence. Pick by what the speaker is saying. Each visual works inside a card (layout A) or floating on the dark stage (layouts B to D).
 
@@ -119,7 +119,7 @@ One visual per sentence. Pick by what the speaker is saying. Each visual works i
 
 ## 5. Captions
 
-![Captions](assets/03-captions.png)
+![Captions](03-captions.png)
 
 | Treatment | When | Spec (1080 x 1920) |
 |---|---|---|
@@ -149,7 +149,7 @@ One visual per sentence. Pick by what the speaker is saying. Each visual works i
 
 ## 7. Story structure
 
-![Story structure](assets/05-story-structure.png)
+![Story structure](05-story-structure.png)
 
 | Beat | Time (35s cut) | Content | Typical visual |
 |---|---|---|---|
